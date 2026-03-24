@@ -38,7 +38,7 @@ describe('Account Page Render', () => {
         )
 
         expect(await screen.findByText('Account Profile')).toBeInTheDocument()
-        expect(await screen.findByText('John Doe Testing')).toBeInTheDocument()
-        expect(await screen.findByText('jhon.doe.testing@email.com')).toBeInTheDocument()
+        expect(await screen.findByDisplayValue('John Doe Testing')).toBeInTheDocument()
+        expect(await screen.findByDisplayValue('jhon.doe.testing@email.com')).toBeInTheDocument()
     })
 })
